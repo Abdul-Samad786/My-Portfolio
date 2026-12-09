@@ -111,7 +111,7 @@ export default function Blog() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {posts.map((post, index) => (
-                <motion.article key={post.slug} variants={cardVariants}>
+                <motion.article key={post.slug} variants={cardVariants} className="h-full">
                   <BlogCard post={post} index={index} />
                 </motion.article>
               ))}

@@ -37,58 +37,57 @@ export default function BlogCard({ post, index }: { post: BlogCardPost; index: n
   return (
     <a
       href={blogPostPath(post.slug)}
-      className="group relative flex flex-col h-full bg-slate-900/70 backdrop-blur-sm rounded-2xl p-6 sm:p-7 shadow-lg hover:shadow-2xl transition-all duration-500 border border-teal/25 hover:border-teal/50 overflow-hidden hover:-translate-y-2"
+      className="group relative block h-full bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 shadow-sm hover:shadow-2xl transition-all duration-500 border border-white/10 hover:border-teal/30 cursor-pointer overflow-hidden"
     >
-      <div className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-0 group-hover:opacity-[0.06] transition-opacity duration-500`} />
-      <div className={`absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r ${gradient}`} />
-      <div className="absolute -top-16 -right-16 w-48 h-48 bg-teal/10 rounded-full blur-3xl opacity-40 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-br from-cyan to-teal opacity-0 group-hover:opacity-5 transition-opacity duration-500" />
+      <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-cyan to-teal rounded-t-2xl" />
+      <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-cyan to-teal opacity-5 rounded-bl-full" />
 
-      <div className="relative flex items-center gap-3 mb-5">
-        <div className={`inline-flex p-2.5 rounded-xl bg-gradient-to-br ${gradient} shadow-md ring-1 ring-white/15 group-hover:scale-105 transition-transform duration-300`}>
-          <Icon className="text-white" size={20} />
-        </div>
-        {badge && (
-          <span className="px-3 py-1 text-xs font-semibold text-teal bg-teal/10 border border-teal/30 rounded-full">
-            {badge}
-          </span>
-        )}
+      <div className={`relative inline-flex p-4 rounded-xl bg-gradient-to-r ${gradient} mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300 ring-2 ring-white/20`}>
+        <Icon className="text-white drop-shadow-sm" size={28} />
       </div>
 
-      <h3 className="relative text-xl sm:text-2xl font-bold text-white mb-3 leading-snug line-clamp-2 group-hover:bg-gradient-to-r group-hover:from-teal group-hover:to-cyan group-hover:bg-clip-text group-hover:text-transparent transition-colors duration-300">
+      {badge && (
+        <span className="relative block w-fit px-4 py-1.5 text-xs font-bold text-teal bg-gradient-to-r from-teal/10 to-cyan/10 border border-teal/30 rounded-full mb-5 shadow-sm capitalize">
+          {post.badge}
+        </span>
+      )}
+
+      <h3 className="relative text-2xl sm:text-3xl font-bold text-white mb-4 group-hover:text-teal transition-colors leading-tight">
         {post.title}
       </h3>
 
-      <p className="relative text-slate-400 text-sm mb-5 line-clamp-3 leading-relaxed flex-1">{post.excerpt}</p>
+      <p className="relative text-slate-300 text-base mb-6 line-clamp-3 leading-relaxed">{post.excerpt}</p>
 
-      <div className="relative flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-teal mb-4 pb-4 border-b border-white/10">
+      <div className="relative flex items-center gap-6 text-sm text-slate-400 mb-5 pb-5 border-b border-white/10">
         {dateLabel && (
-          <div className="flex items-center gap-1.5">
-            <Calendar size={14} className="opacity-90" />
+          <div className="flex items-center gap-2">
+            <Calendar size={16} className="text-teal-500" />
             <span className="font-medium">{dateLabel}</span>
           </div>
         )}
-        <div className="flex items-center gap-1.5">
-          <Clock size={14} className="opacity-90" />
+        <div className="flex items-center gap-2">
+          <Clock size={16} className="text-cyan-500" />
           <span className="font-medium">{post.read_time}</span>
         </div>
       </div>
 
       {displayTags.length > 0 && (
-        <div className="relative flex flex-wrap gap-2 mb-5">
+        <div className="relative flex flex-wrap gap-2 mb-6">
           {displayTags.map((tag) => (
-            <span key={tag} className="px-2.5 py-1 text-xs font-medium text-slate-300 bg-slate-800/80 border border-white/10 rounded-full">
+            <span key={tag} className="px-3 py-1.5 text-xs font-semibold text-slate-300 bg-slate-700/50 border border-white/10 rounded-lg hover:bg-teal/20 hover:border-teal/30 hover:text-teal transition-colors">
               {tag}
             </span>
           ))}
           {post.tags.length > displayTags.length && (
-            <span className="px-2.5 py-1 text-xs font-medium text-slate-500">+{post.tags.length - displayTags.length}</span>
+            <span className="px-3 py-1.5 text-xs font-semibold text-slate-500">+{post.tags.length - displayTags.length}</span>
           )}
         </div>
       )}
 
-      <div className="relative mt-auto inline-flex items-center gap-2 text-teal font-semibold text-sm px-4 py-2 rounded-lg border border-teal/40 bg-teal/5 w-fit group-hover:bg-teal/10 group-hover:border-teal/60 transition-colors duration-300">
+      <div className="relative flex items-center text-teal font-bold text-sm group-hover:text-teal-light bg-gradient-to-r from-teal/10 to-cyan/10 px-4 py-2 rounded-lg border border-teal/30 w-fit">
         <span>Read Full Article</span>
-        <ArrowRight size={16} className="group-hover:translate-x-1.5 transition-transform duration-300" />
+        <ArrowRight size={18} className="ml-2 group-hover:translate-x-2 transition-transform duration-300" />
       </div>
     </a>
   );
