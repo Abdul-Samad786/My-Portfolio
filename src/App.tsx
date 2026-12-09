@@ -83,12 +83,29 @@ function Portfolio() {
   );
 }
 
+/**
+ * Real blog pages are static files (dist/blog/...) served before the SPA.
+ * This only shows when someone opens a /blog/ URL that was never generated.
+ */
+function BlogNotFound() {
+  return (
+    <div className="min-h-screen flex items-center justify-center px-4" style={{ backgroundColor: 'var(--bg-base)' }}>
+      <div className="text-center">
+        <h1 className="text-3xl font-bold text-white mb-3" style={{ fontFamily: 'Syne, sans-serif' }}>Article not found</h1>
+        <p className="text-slate-400 mb-8">This post doesn't exist or is no longer published.</p>
+        <a href="/blog/" className="btn-primary text-sm inline-flex">Browse all articles</a>
+      </div>
+    </div>
+  );
+}
+
 function App() {
   return (
     <BrowserRouter>
       <AdminAuthProvider>
         <Routes>
           <Route path="/" element={<Portfolio />} />
+          <Route path="/blog/*" element={<BlogNotFound />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin" element={<ProtectedRoute />}>
             <Route element={<AdminLayout />}>

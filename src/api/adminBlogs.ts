@@ -114,3 +114,23 @@ export function updateAdminBlog(id: string, input: BlogInput): Promise<AdminBlog
 export async function deleteAdminBlog(id: string): Promise<void> {
   await adminRequest<null>(`/api/admin/blogs/${id}`, { method: 'DELETE' });
 }
+
+/** State of the last frontend rebuild (Vercel deploy hook), as stored by the backend. */
+export interface DeployStatus {
+  configured: boolean;
+  last_status?: 'ok' | 'failed' | 'running' | 'not_configured';
+  last_reason?: string;
+  last_error?: string | null;
+  last_attempt_at?: string;
+  last_success_at?: string;
+  needs_retry?: boolean;
+}
+
+export function fetchDeployStatus(): Promise<DeployStatus> {
+  return adminRequest<DeployStatus>('/api/admin/deploy/status');
+}
+
+/** Ask the backend to call the deploy hook now (used to retry after a failure). */
+export function triggerRebuild(): Promise<DeployStatus> {
+  return adminRequest<DeployStatus>('/api/admin/deploy', { method: 'POST' });
+}

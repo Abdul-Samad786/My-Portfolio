@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && npm run build:blog",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:blog": "vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/build-blog.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.26",

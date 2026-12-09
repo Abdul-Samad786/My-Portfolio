@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { Plus, Pencil, Trash2, Loader2, ChevronLeft, ChevronRight } from 'lucide-react';
 import { fetchAdminBlogs, deleteAdminBlog, type AdminBlog } from '../../api/adminBlogs';
+import DeployPanel from './DeployPanel';
 
 const LIMIT = 10;
 
@@ -13,6 +14,7 @@ export default function BlogList() {
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [deletingId, setDeletingId] = useState<string | null>(null);
+  const [deployRefresh, setDeployRefresh] = useState(0);
 
   const loadBlogs = useCallback((targetPage: number) => {
     setIsLoading(true);
@@ -41,6 +43,7 @@ export default function BlogList() {
       await deleteAdminBlog(id);
       setBlogs((prev) => prev.filter((b) => b._id !== id));
       setTotal((prev) => prev - 1);
+      setDeployRefresh((n) => n + 1);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to delete blog');
     } finally {
@@ -64,6 +67,8 @@ export default function BlogList() {
           <span>New Blog</span>
         </Link>
       </div>
+
+      <DeployPanel refreshKey={deployRefresh} />
 
       {error && (
         <div
