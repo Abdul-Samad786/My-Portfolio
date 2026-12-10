@@ -29,6 +29,7 @@ const experiences: Experience[] = [
     company: 'Infinite IT Solution',
     role: 'Full Stack Engineer',
     period: 'Dec 2026 – Present',
+    location: "Remote", // Add this
     logoColor: '#10B981',
     isCurrent: true,
     achievements: [
