@@ -26,10 +26,9 @@ interface Experience {
 
 const experiences: Experience[] = [
   {
-    company: 'Personal Projects',
-    role: 'Independent Developer',
-    period: 'March 2026 – Present',
-    location: 'Bahawalpur, Pakistan',
+    company: 'Infinite IT Solution',
+    role: 'Full Stack Engineer',
+    period: 'Dec 2026 – Present',
     logoColor: '#10B981',
     isCurrent: true,
     achievements: [
@@ -42,7 +41,7 @@ const experiences: Experience[] = [
   {
     company: 'Holistic TLC',
     role: 'Backend Engineer',
-    period: 'Feb 2025 – March 2026',
+    period: 'Feb 2025 – Nov 2026',
     location: 'Bahawalpur, Pakistan',
     logoColor: '#0ea5e9',
     achievements: [
