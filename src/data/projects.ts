@@ -1,4 +1,4 @@
-import { ShoppingCart, MessagesSquare, Network, HeartPulse, HandHeart, type LucideIcon } from 'lucide-react';
+import { ShoppingCart, MessagesSquare, Network, HeartPulse, HandHeart, type LucideIcon, Cloud } from 'lucide-react';
 
 /**
  * Projects shown in the Projects section.
