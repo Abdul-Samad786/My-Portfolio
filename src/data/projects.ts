@@ -39,6 +39,20 @@ export const projects: Project[] = [
     icon: ShoppingCart,
     isCurrent: true,
   },
+    {
+    title: 'CloudDrop: Private File Locker & Sharing on AWS',
+    description:
+      'Private file locker and sharing platform where file bytes never pass through the backend. Django handles auth, ownership, quotas, metadata and URL signing, while the browser uploads and downloads directly against a private S3 bucket using short-lived presigned URLs. Uploads use a presigned POST locked to the declared size and content type, followed by a server-side confirm that verifies the object and rolls back on mismatch. Share links use 256-bit tokens, hashed passwords, expiry, revocation, and an atomic download limit verified with a 20-thread concurrency test on PostgreSQL. A production Docker setup puts Nginx in front of two backend containers with a strict CSP, and GitHub Actions runs the test suites on every pull request.',
+    result: 'Direct-to-S3 presigned uploads · atomic download limits · 115 backend + 22 frontend tests',
+    technologies: ['Django', 'Django REST Framework', 'PostgreSQL', 'AWS S3', 'Boto3', 'React', 'Vite', 'Tailwind CSS', 'Docker', 'Nginx', 'GitHub Actions'],
+    github: 'https://github.com/Abdul-Samad786/cloud-drop',
+    live: 'http://13.237.8.137/',
+    featured: true,
+    category: 'Cloud & DevOps',
+    badge: 'AWS',
+    badgeColor: 'orange',
+    icon: Cloud,
+  },
   {
     title: 'AI-Powered Professional Networking & Real-Time Messaging',
     description:
