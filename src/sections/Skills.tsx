@@ -15,6 +15,7 @@ const techCategories = {
     description: 'Responsive React interfaces and dashboards for AI and backend-powered products.',
     icons: [
       { name: 'React.js', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
+      { name: 'Next.js', src: 'https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/nextdotjs.svg', bg: '#ffffff' },
       { name: 'TypeScript', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
       { name: 'JavaScript', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
       { name: 'Tailwind CSS', src: 'https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/tailwindcss/tailwindcss-original.svg' },
@@ -28,9 +29,14 @@ const techCategories = {
     description: 'Scalable Python backends with Flask, Django, and documented REST APIs on MongoDB.',
     icons: [
       { name: 'Python', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
+      { name: 'Node.js', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
+      { name: 'NestJS', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg' },
+      { name: 'Express.js', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg', bg: '#ffffff' },
       { name: 'Flask', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg' },
       { name: 'Django', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg' },
       { name: 'FastAPI', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg' },
+      { name: 'Apache Kafka', src: 'https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apachekafka.svg', bg: '#ffffff' },
+      { name: 'RabbitMQ', src: 'https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/rabbitmq.svg', bg: '#ffffff' },
     ] as TechIcon[],
   },
   mlAi: {
@@ -63,8 +69,10 @@ const techCategories = {
     description: 'Containerized deployments, Linux servers, and CI/CD for reliable shipping.',
     icons: [
       { name: 'AWS', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg' },
+      { name: 'Terraform', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg' },
       { name: 'Docker', src: 'https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png' },
       { name: 'Linux', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg' },
+      { name: 'System Administration', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg', bg: '#ffffff' },
       { name: 'Nginx', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg' },
       { name: 'GitHub Actions', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg' },
       { name: 'GitLab CI/CD', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg' },
