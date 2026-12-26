@@ -36,7 +36,7 @@ export default function Footer() {
               Abdul Samad Tariq
             </h3>
             <p className="text-sm mb-5 leading-relaxed" style={{ color: 'var(--text-muted)' }}>
-              Machine Learning Engineer & Backend Developer. Building AI systems and scalable Python APIs.
+              Full-Stack Software Engineer · AI. Building AI systems and scalable Python APIs.
             </p>
             <div className="flex gap-3">
               {socialLinks.map(({ icon: Icon, href, label }) => (

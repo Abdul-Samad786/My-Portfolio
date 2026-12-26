@@ -1,6 +1,6 @@
 # Abdul Samad Tariq — Portfolio
 
-Machine Learning Engineer & Backend Developer portfolio built with React, TypeScript, and Tailwind CSS.
+Full-Stack Software Engineer · AI portfolio built with React, TypeScript, and Tailwind CSS.
 
 ## 🚀 Features
 
@@ -171,7 +171,7 @@ This project is open source and available for personal and commercial use.
 
 ## 👨‍💻 Author
 
-Abdul Samad Tariq — Machine Learning Engineer & Backend Developer
+Abdul Samad Tariq — Full-Stack Software Engineer · AI
 
 ---
 

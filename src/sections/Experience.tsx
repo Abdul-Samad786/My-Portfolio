@@ -26,47 +26,30 @@ interface Experience {
 
 const experiences: Experience[] = [
   {
-    company: 'Infinite IT Solution',
-    role: 'Full Stack Engineer',
-    period: 'Dec 2026 – Present',
-    location: "Remote", // Add this
-    logoColor: '#10B981',
-    isCurrent: true,
-    achievements: [
-      'Building and shipping AI-powered applications, including an eBay marketplace platform that integrates official APIs for product research, listing workflows, and AI-driven margin and market analysis',
-'Developing a real-time professional networking platform with Flask, MongoDB, WebSockets, messaging, notifications, and AI-powered matching capabilities',
-'Building practical LLM, RAG, and agentic AI systems that connect language models with tools, data, APIs, and workflows to solve real-world problems'
-    ],
-    technologies: ['Python', 'Django', 'Flask', 'MongoDB', 'Langchain', 'OpenAI API', 'WebSockets', 'REST APIs'],
-  },
-  {
     company: 'Holistic TLC',
-    role: 'Backend Engineer',
+    role: 'Backend Developer',
     period: 'Feb 2025 – Nov 2026',
     location: 'Bahawalpur, Pakistan',
     logoColor: '#0ea5e9',
     achievements: [
-      'Developed and maintained scalable backend applications using the <strong>Flask</strong> framework with <strong>MongoDB</strong> as the primary database, ensuring high performance and reliability under production workloads',
-      'Designed backend architecture with scalability as a core principle, implementing modular and maintainable code structures to support growing application demands',
-      'Led migration initiative from <strong>Flask to Django</strong>, demonstrating adaptability across Python web frameworks while maintaining continuity of backend services',
-      'Built and documented <strong>RESTful APIs</strong> to support frontend integration and third-party service communication, following best practices for security and performance',
+      'Built and maintained Flask backend services with MongoDB, and wrote REST APIs consumed by the frontend and third-party integrations.',
+      'Worked on migrating backend services from Flask to Django while keeping existing functionality running, and documented the APIs for frontend developers.',
+      'Organised backend code into modular components.',
     ],
     technologies: ['Python', 'Flask', 'Django', 'MongoDB', 'REST APIs'],
   },
   {
     company: 'Enliven AI',
-    role: 'Machine Learning Engineer',
+    role: 'Junior Machine Learning Engineer',
     period: 'May 2023 – Jan 2025',
     location: 'Bahawalpur, Pakistan',
     logoColor: '#818cf8',
     achievements: [
-      'Developed <strong>voice cloning agents</strong> integrating AI agents with voice synthesis models to automate voice-based generation and interaction workflows',
-      'Engineered an <strong>Australia-based real-estate prediction system</strong> that combines business-question analysis, property data processing, and machine learning to predict house prices and support data-driven real-estate decisions',
-      'Developed an <strong>AI-powered autograder</strong> that evaluates programming assignments against defined requirements, automating submission analysis and grading workflows',
-      'Performed <strong>time-series analysis and forecasting</strong>, developing predictive models to identify temporal patterns and generate forecasts from historical data',
-      'Worked on a <strong>Java language research project</strong> involving dataset analysis, machine learning model development, prediction, and validation to evaluate model performance'
+      'Fine-tuned SmolLM2 with LoRA for a unit-conversion assistant, comparing in-context learning against LoRA fine-tuned and RFT-trained variants.',
+      'Built a multilingual voice-cloning pipeline with YourTTS that generates speech from user text and a reference WAV file.',
+      'Built a house-price prediction pipeline combining NLP embeddings with regression models and SHAP explanations; also worked on an LLM-based autograder for programming assignments.',
     ],
-    technologies: ['Python', 'PyTorch', 'TensorFlow', 'scikit-learn', 'NLP', 'SHAP', 'LoRA', 'YourTTS'],
+    technologies: ['Python', 'PyTorch', 'scikit-learn', 'NLP', 'SHAP', 'LoRA', 'YourTTS'],
   },
 ];
 
@@ -129,7 +112,7 @@ export default function Experience() {
           aria-label="Career statistics"
         >
           {[
-            { value: '3+', label: 'Years Experience' },
+            { value: 'Since 2023', label: 'Industry experience' },
             { value: '2', label: 'Companies' },
             { value: 'AI + Full Stack Engineering', label: 'Focus' },
           ].map(({ value, label }) => (

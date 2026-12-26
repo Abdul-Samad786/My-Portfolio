@@ -21,6 +21,8 @@ interface GitHubActivityProps {
   username: string;
 }
 
+const FEATURED_REPOS = ['cloud-drop', 'TechConnect-AI', 'Load_Balancer_Application'];
+
 export default function GitHubActivity({ username }: GitHubActivityProps) {
   const [stats, setStats] = useState<GitHubStats | null>(null);
   const [loading, setLoading] = useState(true);
@@ -168,9 +170,10 @@ export default function GitHubActivity({ username }: GitHubActivityProps) {
           }
         }
 
-        // Get recent repositories
-        const recentRepos = publicRepos
-          .slice(0, 6)
+        // Curated repositories, shown in this order
+        const recentRepos = FEATURED_REPOS
+          .map((name) => reposData.find((repo: { name: string }) => repo.name === name))
+          .filter(Boolean)
           .map((repo: any) => ({
             name: repo.name,
             description: repo.description || 'No description',

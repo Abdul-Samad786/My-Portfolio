@@ -120,8 +120,8 @@ export default function Navigation() {
               <span className="text-base font-bold tracking-tight" style={{ color: 'var(--text-primary)', fontFamily: 'Syne, sans-serif' }}>
                 Abdul Samad Tariq
               </span>
-              <span className="text-[10px] hidden sm:block" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace', letterSpacing: '0.08em' }}>
-                FULL STACK · AI/ML
+              <span className="text-[10px] hidden sm:block uppercase" style={{ color: 'var(--text-muted)', fontFamily: 'JetBrains Mono, monospace', letterSpacing: '0.08em' }}>
+                Full-Stack Software Engineer · AI
               </span>
             </div>
           </motion.a>

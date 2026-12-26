@@ -380,7 +380,7 @@ export default function ProfileImage({
             {/* <div className="w-full h-full relative">
               <img
                 src="/Abdul-pic.png"
-                alt="Abdul Samad Tariq - Machine Learning Engineer"
+                alt="Abdul Samad Tariq - Full-Stack Software Engineer · AI"
                 className="absolute top-[58%] left-1/2 transform -translate-x-1/2 -translate-y-1/2 rounded-full object-cover shadow-2xl"
                 style={{
                   height: `${containerSize * 1.1}px`,
@@ -418,7 +418,7 @@ export default function ProfileImage({
             {/* Actual Image */}
             <img
                 src="/Abdul-pic.png"
-              alt="Abdul Samad Tariq - Machine Learning Engineer & Backend Developer"
+              alt="Abdul Samad Tariq - Full-Stack Software Engineer · AI"
               className={`${sizeClasses[size]} rounded-full object-cover shadow-2xl`}
               style={{
                 boxShadow: size === 'medium'

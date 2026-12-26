@@ -161,13 +161,7 @@ export default function About() {
               
               <div className="space-y-4 text-base leading-relaxed">
                 <p className="text-[#E2E8F0]">
-                  I'm an AI/ML Engineer and Full Stack Developer focused on building intelligent software from idea to production.                </p>
-                
-                <p className="text-[#E2E8F0]">
-                  My work spans machine learning, LLM applications, RAG, and agentic AI, alongside backend and frontend engineering. I build the systems around AI — from data and model pipelines to APIs, application logic, and user-facing products.
-                </p>
-                <p className="text-[#E2E8F0]">
-                  I enjoy turning AI capabilities into reliable software that solves real problems, rather than keeping them confined to notebooks and experiments.
+                  Full-stack software engineer who builds AI-powered products end to end, from the database and APIs to the interface people actually use. I focus on turning LLM capabilities into features that work reliably inside real applications, not just in notebooks, with industry experience in both backend and machine learning engineering.
                 </p>
               </div>
             </motion.div>

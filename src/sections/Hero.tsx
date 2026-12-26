@@ -160,7 +160,7 @@ export default function Hero() {
                 <span className="opacity-50">&gt;</span>
                 <Typewriter
                   options={{
-                    strings: ['AI Engineer','Full Stack Developer'],
+                    strings: ['Full-Stack Software Engineer · AI'],
                     autoStart: true,
                     loop: true,
                     delay: 65,
@@ -190,7 +190,7 @@ export default function Hero() {
                 aria-label="Career highlights"
               >
                 {[
-                  { value: '3+', label: 'Years' },
+                  { value: 'Since 2023', label: 'Industry experience' },
                   { value: 'AI + Full Stack Engineering', label: 'Focus' },
                 ].map(({ value, label }) => (
                   <div key={label} className="stat-pill">
